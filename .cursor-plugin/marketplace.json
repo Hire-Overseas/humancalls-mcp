@@ -1,0 +1,16 @@
+{
+  "name": "humancalls",
+  "owner": {
+    "name": "Hire Overseas"
+  },
+  "metadata": {
+    "description": "HumanCalls: have a person make the phone call, from your AI assistant."
+  },
+  "plugins": [
+    {
+      "name": "humancalls",
+      "source": "./",
+      "description": "A real person phones a US or Canadian business for you and reports back what was said."
+    }
+  ]
+}

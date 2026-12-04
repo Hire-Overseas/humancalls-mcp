@@ -1,0 +1,16 @@
+{
+  "name": "humancalls",
+  "version": "1.0.3",
+  "description": "Have a real person phone a US or Canadian business for you and report back what was said.",
+  "mcpServers": {
+    "humancalls": {
+      "url": "https://humancalls.ai/mcp",
+      "type": "http",
+      "description": "A real person phones a US or Canadian business and reports back: stock checks, quotes, opening hours, appointment inquiries and follow-ups.",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

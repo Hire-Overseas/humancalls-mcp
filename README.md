@@ -1,5 +1,7 @@
 # HumanCalls
 
+[![HumanCalls MCP connector](https://glama.ai/mcp/connectors/io.github.Hire-Overseas/humancalls-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Hire-Overseas/humancalls-mcp)
+
 A person phones a US or Canadian business for you and reports back what was said.
 
 HumanCalls connects Claude, ChatGPT, Cursor and other MCP clients to [HumanCalls](https://humancalls.ai). Your assistant describes the call, a person places it, and a reviewed summary comes back. Callers introduce themselves, say who they are calling for, and say the call is recorded.
