@@ -85,7 +85,8 @@ Any other client that supports MCP over Streamable HTTP with OAuth can use the s
 | `list_calls` | Recent calls. | No |
 | `cancel_call` | Cancels a call that is still queued or assigned, before anyone dials. | Yes |
 | `answer_question` | Replies when the caller asks a question before dialing. | Yes |
-| `add_details` | Adds information before the first dial. | Yes |
+| `add_details` | Appends a note before the first dial. | Yes |
+| `update_call` | Changes the request before the first dial: replaces the goal, context, answers to bring back, or `max_minutes`. Same call, re-checked automatically. | Yes |
 | `get_account` | Remaining credit and minutes. | No |
 
 In ChatGPT and Claude, a finished call shows as a card with status, summary, answers and cost. Results are read with `get_call` when you ask. Recordings and transcripts can arrive a little after the call finishes, so ask again if those links are missing.
