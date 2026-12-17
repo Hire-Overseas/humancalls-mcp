@@ -28,7 +28,8 @@ Do not promise a result time, and do not poll in a loop. Check with `get_call` w
 
 - `get_call` gives the status and, once finished, the summary, answers and cost. Offer the transcript only if the user wants what was said. Recording and transcript links can arrive after the call finishes, so read the call again if they are missing.
 - If `open_questions` has an entry, the caller needs something before dialing. Ask the user, then send it with `answer_question`. If the user doesn't know, say so with `unavailable`.
-- `add_details` adds information to a call that has not started dialing.
+- To change a call that has not started dialing, use `update_call`: it replaces the goal, the context, the answers to bring back (`collect`) or `max_minutes`, and keeps the same call. Use `add_details` only to append a note. Do not cancel and request again just to change the wording; that loses the call's place and any review already done.
+- If `get_call` says the request is held for a safety review, tell the user. When the stage says the check could not tell whether the user may act on the account or order, and it is the user's own, add that with `update_call` or `add_details` (for example the email the order is under). Do not invent permission the user has not given.
 - `cancel_call` cancels a call that is still queued or assigned. A canceled call costs $0.
 - `list_calls` shows recent calls. `get_account` shows remaining credit and minutes.
 
