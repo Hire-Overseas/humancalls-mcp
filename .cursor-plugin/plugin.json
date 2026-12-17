@@ -24,5 +24,9 @@
     "Assistants"
   ],
   "skills": "skills",
-  "mcpServers": ".cursor-plugin/mcp.json"
+  "mcpServers": {
+    "humancalls": {
+      "url": "https://humancalls.ai/mcp"
+    }
+  }
 }
