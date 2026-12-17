@@ -1,6 +1,6 @@
 {
   "name": "humancalls",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "Have a real person phone a US or Canadian business for you and report back what was said.",
   "mcpServers": {
     "humancalls": {
