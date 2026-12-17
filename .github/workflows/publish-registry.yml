@@ -2,7 +2,7 @@ name: Publish to the MCP registry
 on:
   workflow_dispatch:
   push:
-    branches: [release]
+    branches: [main]
     paths: [server.json]
     tags: ["v*"]
 permissions:
