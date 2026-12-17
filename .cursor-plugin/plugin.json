@@ -23,7 +23,6 @@
     "Phone calls",
     "Assistants"
   ],
-  "logo": ".github/logo-400.png",
   "skills": "skills",
   "mcpServers": ".cursor-plugin/mcp.json"
 }
